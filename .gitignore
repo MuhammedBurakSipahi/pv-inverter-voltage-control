@@ -1,0 +1,20 @@
+.DS_Store
+.venv/
+__pycache__/
+*.py[cod]
+.cache/
+.env
+*.lic
+*.log
+
+# Downloaded data and outputs from local runs
+/aemo-archives/
+/04_veri/ham/
+/04_veri/egitim/
+/04_veri/dogrulama/
+/04_veri/test/
+/05_deneyler/D005_33_bara_kayipli/
+/05_deneyler/D009_ilk_ai/
+/05_deneyler/D026_d019_egitim_kapsami/
+/05_deneyler/D029_aemo_uc_gun/
+/06_sonuclar/

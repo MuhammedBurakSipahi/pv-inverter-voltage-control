@@ -1,0 +1,312 @@
+{
+  "gunler_aest": [
+    "2025-02-07",
+    "2025-02-16",
+    "2025-02-25"
+  ],
+  "adim_dakika": 5,
+  "seri_ayri_surecler": true,
+  "is_parcacigi": 1,
+  "metrikler": {
+    "ham_d026": {
+      "surec_kimligi": 8505,
+      "model_sha256": "c40acea2181cfec31386ada5f1d8f6751c624581ccf5765ea293114117b9ea7a",
+      "girdi_sha256": {
+        "2025-02-07": "ad5f1045648bef8ad10bcfe3ef367f68ec54503b05ecaf47a47ba5f7ede106b0",
+        "2025-02-16": "4c03703e1f72256401a1584aeb840812283ac0673e2b7b9e07c48b09c86a4578",
+        "2025-02-25": "55c8d8bd0728d3a10aa4a97cca0b809bfe325080abed47a1f73b14ad82886f6e"
+      },
+      "gunler": {
+        "2025-02-07": {
+          "aralik": 288,
+          "uygun": 244,
+          "gerilim_ihlali": 44,
+          "kapasite_ihlali": 0,
+          "en_buyuk_gerilim_sapmasi_pu": 0.0026610759901198877,
+          "karar_toplam_s": 0.038352870014932705,
+          "karar_ort_ms": 0.13316968755184966,
+          "karar_p95_ms": 0.1622829999178066,
+          "ort_toplam_mutlak_q_mvar": 0.6488081060015501,
+          "enerji_maliyeti_aud": 6747.037900933283,
+          "kayip_mwh": 2.2307379969199785,
+          "qp_aralik": null,
+          "gurobi_aralik": null,
+          "yuklenen_baslangic": null
+        },
+        "2025-02-16": {
+          "aralik": 288,
+          "uygun": 211,
+          "gerilim_ihlali": 77,
+          "kapasite_ihlali": 0,
+          "en_buyuk_gerilim_sapmasi_pu": 0.002652200988893849,
+          "karar_toplam_s": 0.03808887396371574,
+          "karar_ort_ms": 0.13225303459623522,
+          "karar_p95_ms": 0.1584124996952596,
+          "ort_toplam_mutlak_q_mvar": 0.3673769509729772,
+          "enerji_maliyeti_aud": 4751.03403553102,
+          "kayip_mwh": 1.7758744526233003,
+          "qp_aralik": null,
+          "gurobi_aralik": null,
+          "yuklenen_baslangic": null
+        },
+        "2025-02-25": {
+          "aralik": 288,
+          "uygun": 235,
+          "gerilim_ihlali": 53,
+          "kapasite_ihlali": 0,
+          "en_buyuk_gerilim_sapmasi_pu": 0.0026498455864333303,
+          "karar_toplam_s": 0.03861022198543651,
+          "karar_ort_ms": 0.13406327078276567,
+          "karar_p95_ms": 0.16173530184460105,
+          "ort_toplam_mutlak_q_mvar": 0.3907030165780096,
+          "enerji_maliyeti_aud": 3768.0676544428256,
+          "kayip_mwh": 1.9357429510301363,
+          "qp_aralik": null,
+          "gurobi_aralik": null,
+          "yuklenen_baslangic": null
+        }
+      },
+      "toplam": {
+        "aralik": 864,
+        "uygun": 690,
+        "gerilim_ihlali": 174,
+        "kapasite_ihlali": 0,
+        "en_buyuk_gerilim_sapmasi_pu": 0.0026610759901198877,
+        "karar_toplam_s": 0.11505196596408496,
+        "karar_ort_ms": 0.13316199764361686,
+        "karar_p95_ms": 0.16169555092346855,
+        "ort_toplam_mutlak_q_mvar": 0.46896269118417894,
+        "enerji_maliyeti_aud": 15266.139590907129,
+        "kayip_mwh": 5.942355400573415,
+        "qp_aralik": null,
+        "gurobi_aralik": null,
+        "yuklenen_baslangic": null
+      }
+    },
+    "kontrollu_d026": {
+      "surec_kimligi": 8509,
+      "model_sha256": "c40acea2181cfec31386ada5f1d8f6751c624581ccf5765ea293114117b9ea7a",
+      "girdi_sha256": {
+        "2025-02-07": "ad5f1045648bef8ad10bcfe3ef367f68ec54503b05ecaf47a47ba5f7ede106b0",
+        "2025-02-16": "4c03703e1f72256401a1584aeb840812283ac0673e2b7b9e07c48b09c86a4578",
+        "2025-02-25": "55c8d8bd0728d3a10aa4a97cca0b809bfe325080abed47a1f73b14ad82886f6e"
+      },
+      "gunler": {
+        "2025-02-07": {
+          "aralik": 288,
+          "uygun": 288,
+          "gerilim_ihlali": 0,
+          "kapasite_ihlali": 0,
+          "en_buyuk_gerilim_sapmasi_pu": 9.922804928841344e-07,
+          "karar_toplam_s": 4.530983003052825,
+          "karar_ort_ms": 15.732579871711197,
+          "karar_p95_ms": 40.25064770085008,
+          "ort_toplam_mutlak_q_mvar": 0.6546821057680421,
+          "enerji_maliyeti_aud": 6747.055285145627,
+          "kayip_mwh": 2.2309836646620615,
+          "qp_aralik": 44,
+          "gurobi_aralik": null,
+          "yuklenen_baslangic": null
+        },
+        "2025-02-16": {
+          "aralik": 288,
+          "uygun": 288,
+          "gerilim_ihlali": 0,
+          "kapasite_ihlali": 0,
+          "en_buyuk_gerilim_sapmasi_pu": 0.0,
+          "karar_toplam_s": 5.037200701011898,
+          "karar_ort_ms": 17.490280211846866,
+          "karar_p95_ms": 38.49215799928057,
+          "ort_toplam_mutlak_q_mvar": 0.37283356495074493,
+          "enerji_maliyeti_aud": 4750.8931103652785,
+          "kayip_mwh": 1.7743549138226893,
+          "qp_aralik": 77,
+          "gurobi_aralik": null,
+          "yuklenen_baslangic": null
+        },
+        "2025-02-25": {
+          "aralik": 288,
+          "uygun": 288,
+          "gerilim_ihlali": 0,
+          "kapasite_ihlali": 0,
+          "en_buyuk_gerilim_sapmasi_pu": 2.0710960146885782e-07,
+          "karar_toplam_s": 4.564778540967382,
+          "karar_ort_ms": 15.849925489470074,
+          "karar_p95_ms": 35.41126884920229,
+          "ort_toplam_mutlak_q_mvar": 0.3946250053888098,
+          "enerji_maliyeti_aud": 3768.0274642814097,
+          "kayip_mwh": 1.9353876909943075,
+          "qp_aralik": 53,
+          "gurobi_aralik": null,
+          "yuklenen_baslangic": null
+        }
+      },
+      "toplam": {
+        "aralik": 864,
+        "uygun": 864,
+        "gerilim_ihlali": 0,
+        "kapasite_ihlali": 0,
+        "en_buyuk_gerilim_sapmasi_pu": 9.922804928841344e-07,
+        "karar_toplam_s": 14.132962245032104,
+        "karar_ort_ms": 16.35759519100938,
+        "karar_p95_ms": 38.788077699064104,
+        "ort_toplam_mutlak_q_mvar": 0.4740468920358656,
+        "enerji_maliyeti_aud": 15265.975859792316,
+        "kayip_mwh": 5.940726269479059,
+        "qp_aralik": 174,
+        "gurobi_aralik": null,
+        "yuklenen_baslangic": null
+      }
+    },
+    "gurobi": {
+      "surec_kimligi": 8512,
+      "model_sha256": null,
+      "girdi_sha256": {
+        "2025-02-07": "ad5f1045648bef8ad10bcfe3ef367f68ec54503b05ecaf47a47ba5f7ede106b0",
+        "2025-02-16": "4c03703e1f72256401a1584aeb840812283ac0673e2b7b9e07c48b09c86a4578",
+        "2025-02-25": "55c8d8bd0728d3a10aa4a97cca0b809bfe325080abed47a1f73b14ad82886f6e"
+      },
+      "gunler": {
+        "2025-02-07": {
+          "aralik": 288,
+          "uygun": 288,
+          "gerilim_ihlali": 0,
+          "kapasite_ihlali": 0,
+          "en_buyuk_gerilim_sapmasi_pu": 3.560744477049127e-09,
+          "karar_toplam_s": 56.14458091000051,
+          "karar_ort_ms": 194.94646149305734,
+          "karar_p95_ms": 332.7944623999428,
+          "ort_toplam_mutlak_q_mvar": 0.6252630614749054,
+          "enerji_maliyeti_aud": 6747.357273124117,
+          "kayip_mwh": 2.2350049813857717,
+          "qp_aralik": null,
+          "gurobi_aralik": 233,
+          "yuklenen_baslangic": 0
+        },
+        "2025-02-16": {
+          "aralik": 288,
+          "uygun": 288,
+          "gerilim_ihlali": 0,
+          "kapasite_ihlali": 0,
+          "en_buyuk_gerilim_sapmasi_pu": 6.513795058893379e-10,
+          "karar_toplam_s": 40.21619404999001,
+          "karar_ort_ms": 139.63956267357642,
+          "karar_p95_ms": 313.9545374997396,
+          "ort_toplam_mutlak_q_mvar": 0.3388747633082346,
+          "enerji_maliyeti_aud": 4751.4099117638,
+          "kayip_mwh": 1.774434034847487,
+          "qp_aralik": null,
+          "gurobi_aralik": 156,
+          "yuklenen_baslangic": 0
+        },
+        "2025-02-25": {
+          "aralik": 288,
+          "uygun": 288,
+          "gerilim_ihlali": 0,
+          "kapasite_ihlali": 0,
+          "en_buyuk_gerilim_sapmasi_pu": 2.7258217905057336e-10,
+          "karar_toplam_s": 38.64324783302436,
+          "karar_ort_ms": 134.17794386466792,
+          "karar_p95_ms": 284.979835850936,
+          "ort_toplam_mutlak_q_mvar": 0.36926651326984244,
+          "enerji_maliyeti_aud": 3768.546521475192,
+          "kayip_mwh": 1.9401155921997955,
+          "qp_aralik": null,
+          "gurobi_aralik": 158,
+          "yuklenen_baslangic": 0
+        }
+      },
+      "toplam": {
+        "aralik": 864,
+        "uygun": 864,
+        "gerilim_ihlali": 0,
+        "kapasite_ihlali": 0,
+        "en_buyuk_gerilim_sapmasi_pu": 3.560744477049127e-09,
+        "karar_toplam_s": 135.00402279301488,
+        "karar_ort_ms": 156.2546560104339,
+        "karar_p95_ms": 311.6777249495499,
+        "ort_toplam_mutlak_q_mvar": 0.44446811268432745,
+        "enerji_maliyeti_aud": 15267.31370636311,
+        "kayip_mwh": 5.949554608433054,
+        "qp_aralik": null,
+        "gurobi_aralik": 547,
+        "yuklenen_baslangic": 0
+      }
+    },
+    "gurobi_d009": {
+      "surec_kimligi": 8542,
+      "model_sha256": "cc84f885305a161a13934ec6ef0466d695e7126616d805da1b992690fbf7efb7",
+      "girdi_sha256": {
+        "2025-02-07": "ad5f1045648bef8ad10bcfe3ef367f68ec54503b05ecaf47a47ba5f7ede106b0",
+        "2025-02-16": "4c03703e1f72256401a1584aeb840812283ac0673e2b7b9e07c48b09c86a4578",
+        "2025-02-25": "55c8d8bd0728d3a10aa4a97cca0b809bfe325080abed47a1f73b14ad82886f6e"
+      },
+      "gunler": {
+        "2025-02-07": {
+          "aralik": 288,
+          "uygun": 288,
+          "gerilim_ihlali": 0,
+          "kapasite_ihlali": 0,
+          "en_buyuk_gerilim_sapmasi_pu": 4.434488332094588e-09,
+          "karar_toplam_s": 43.636865546985064,
+          "karar_ort_ms": 151.5168942603648,
+          "karar_p95_ms": 251.5746624989333,
+          "ort_toplam_mutlak_q_mvar": 0.6252765813789496,
+          "enerji_maliyeti_aud": 6747.356724441592,
+          "kayip_mwh": 2.2349998607640114,
+          "qp_aralik": null,
+          "gurobi_aralik": 233,
+          "yuklenen_baslangic": 233
+        },
+        "2025-02-16": {
+          "aralik": 288,
+          "uygun": 288,
+          "gerilim_ihlali": 0,
+          "kapasite_ihlali": 0,
+          "en_buyuk_gerilim_sapmasi_pu": 5.17585974080248e-11,
+          "karar_toplam_s": 28.07963382399248,
+          "karar_ort_ms": 97.49872855552945,
+          "karar_p95_ms": 202.68485854958269,
+          "ort_toplam_mutlak_q_mvar": 0.3388769763568331,
+          "enerji_maliyeti_aud": 4751.409916767351,
+          "kayip_mwh": 1.774433232504094,
+          "qp_aralik": null,
+          "gurobi_aralik": 156,
+          "yuklenen_baslangic": 154
+        },
+        "2025-02-25": {
+          "aralik": 288,
+          "uygun": 288,
+          "gerilim_ihlali": 0,
+          "kapasite_ihlali": 0,
+          "en_buyuk_gerilim_sapmasi_pu": 6.906165639364303e-10,
+          "karar_toplam_s": 27.90491633099009,
+          "karar_ort_ms": 96.89207059371559,
+          "karar_p95_ms": 194.93285384942283,
+          "ort_toplam_mutlak_q_mvar": 0.3692770783375998,
+          "enerji_maliyeti_aud": 3768.5460283228886,
+          "kayip_mwh": 1.9401111950559362,
+          "qp_aralik": null,
+          "gurobi_aralik": 158,
+          "yuklenen_baslangic": 158
+        }
+      },
+      "toplam": {
+        "aralik": 864,
+        "uygun": 864,
+        "gerilim_ihlali": 0,
+        "kapasite_ihlali": 0,
+        "en_buyuk_gerilim_sapmasi_pu": 4.434488332094588e-09,
+        "karar_toplam_s": 99.62141570196763,
+        "karar_ort_ms": 115.30256446986995,
+        "karar_p95_ms": 214.41919184781,
+        "ort_toplam_mutlak_q_mvar": 0.4444768786911275,
+        "enerji_maliyeti_aud": 15267.312669531831,
+        "kayip_mwh": 5.949544288324042,
+        "qp_aralik": null,
+        "gurobi_aralik": 547,
+        "yuklenen_baslangic": 545
+      }
+    }
+  }
+}

@@ -1,0 +1,17 @@
+{
+  "DISPATCHREGIONSUM": {
+    "alan": "INITIALSUPPLY",
+    "url": "https://nemweb.com.au/Data_Archive/Wholesale_Electricity/MMSDM/2025/MMSDM_2025_02/MMSDM_Historical_Data_SQLLoader/DATA/PUBLIC_ARCHIVE%23DISPATCHREGIONSUM%23FILE01%23202502010000.zip",
+    "sha256": "d41d5a2eac0934304b2c5d849600dc5c940766db15b400b47d3c8c1c418edd63"
+  },
+  "DISPATCH_UNIT_SCADA": {
+    "alan": "SCADAVALUE",
+    "url": "https://nemweb.com.au/Data_Archive/Wholesale_Electricity/MMSDM/2025/MMSDM_2025_02/MMSDM_Historical_Data_SQLLoader/DATA/PUBLIC_ARCHIVE%23DISPATCH_UNIT_SCADA%23FILE01%23202502010000.zip",
+    "sha256": "f9b3467f89c77501d4c65c14494ac7e7d5e532efee2fa0c3a1073b4f1d93aaae"
+  },
+  "TRADINGPRICE": {
+    "alan": "RRP",
+    "url": "https://nemweb.com.au/Data_Archive/Wholesale_Electricity/MMSDM/2025/MMSDM_2025_02/MMSDM_Historical_Data_SQLLoader/DATA/PUBLIC_ARCHIVE%23TRADINGPRICE%23FILE01%23202502010000.zip",
+    "sha256": "830ac45e89e67598112cec3d99310f1fdb14c8b5a447d04f72187bbb869df99a"
+  }
+}

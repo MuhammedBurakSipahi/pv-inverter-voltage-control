@@ -1,0 +1,26 @@
+{
+  "voltage_min_pu": 0.95,
+  "voltage_max_pu": 1.05,
+  "slack_voltage_pu": 1.0,
+  "inverters": [
+    {
+      "bus": 6,
+      "p_rated_mw": 1.0,
+      "s_mva": 1.2
+    },
+    {
+      "bus": 18,
+      "p_rated_mw": 1.0,
+      "s_mva": 1.2
+    },
+    {
+      "bus": 33,
+      "p_rated_mw": 1.0,
+      "s_mva": 1.2
+    }
+  ],
+  "scenario": {
+    "load_scale": 1.0,
+    "pv_fraction": 0.3
+  }
+}
