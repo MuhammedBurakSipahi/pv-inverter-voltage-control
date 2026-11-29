@@ -19,6 +19,10 @@ The four methods were evaluated on 864 five-minute intervals from February 7, 16
 
 Feasibility uses a voltage band of 0.95–1.05 p.u. with a numerical tolerance of 1e-6 p.u. Decision times include method-specific AC checks, corrections and start preparation. The common final AC assessment is outside the decision timer. In this run, direct Gurobi took 9.55 times as long as AC-checked AI, and the AI starting point reduced total solver decision time by 26.2%. The correction can return an infeasible command when it cannot resolve a violation. The timing and feasibility results apply to these test conditions. See the [recorded summary](results/reference/summary.json) for per-day metrics and input and model hashes.
 
+## Paper
+
+[Read the IEEE PES-format paper (PDF)](docs/PV_Inverter_Voltage_Control_IEEE_PES.pdf).
+
 ## Run the project
 
 The recorded environment used Python 3.12 on macOS with the [pinned versions](03_model_ve_kod/requirements-lock.txt). The optimization and correction steps require a working Gurobi license. Run the commands below from the repository root in a macOS or Linux shell.
