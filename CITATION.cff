@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software in your research, please cite it as below."
+title: "AI-Assisted PV Inverter Voltage Control in an IEEE 33-Bus Distribution Network"
+type: software
+authors:
+  - family-names: "Sipahi"
+    given-names: "Muhammed Burak"
+    affiliation: "Yildiz Technical University"
+repository-code: "https://github.com/MuhammedBurakSipahi/pv-inverter-voltage-control"
+keywords:
+  - power systems
+  - photovoltaic inverters
+  - voltage control
+  - mathematical optimization
+  - machine learning
+  - Gurobi
+  - IEEE 33-bus
