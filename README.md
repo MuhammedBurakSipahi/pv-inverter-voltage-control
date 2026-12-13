@@ -1,5 +1,7 @@
 # PV Inverter Voltage Control on a 33-Bus Feeder
 
+[![PV feeder tests](https://github.com/MuhammedBurakSipahi/pv-inverter-voltage-control/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/MuhammedBurakSipahi/pv-inverter-voltage-control/actions/workflows/tests.yml)
+
 This project compares four ways to choose reactive power setpoints for three PV inverters on the Baran–Wu 33-bus feeder. The reference method solves a continuous, nonconvex, lossy DistFlow model with Gurobi. It minimizes the sum of squared reactive power setpoints normalized by inverter ratings, subject to feeder equations, voltage limits and inverter capability.
 
 ![Baran–Wu 33-bus feeder with inverters at buses 6, 18 and 33](assets/baran-wu-33-bus.png)
