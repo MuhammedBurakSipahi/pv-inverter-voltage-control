@@ -23,6 +23,19 @@ Feasibility uses a voltage band of 0.95–1.05 p.u. with a numerical tolerance o
 
 [Read the IEEE PES-format paper (PDF)](docs/PV_Inverter_Voltage_Control_IEEE_PES.pdf).
 
+## Run the feeder tests without Gurobi
+
+Use Python 3.12 and run these commands from the repository root.
+
+```bash
+python3.12 -m venv .venv-tests
+source .venv-tests/bin/activate
+python -m pip install -r requirements-test.txt
+PYTHONPATH=03_model_ve_kod python -m unittest discover -s tests -v
+```
+
+The tests cover network construction, inverter reactive power limits, AC power balance and the voltage response to reactive power. They exercise the pandapower layer. Solver optimality, trained models and the recorded benchmark are outside this suite.
+
 ## Run the project
 
 The recorded environment used Python 3.12 on macOS with the [pinned versions](03_model_ve_kod/requirements-lock.txt). The optimization and correction steps require a working Gurobi license. Run the commands below from the repository root in a macOS or Linux shell.

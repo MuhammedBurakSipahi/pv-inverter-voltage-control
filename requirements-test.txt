@@ -1,0 +1,4 @@
+numpy==2.4.6
+pandapower==3.5.6
+pandas==2.3.3
+scipy==1.18.1
